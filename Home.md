@@ -1,4 +1,4 @@
-Hola a tod@s, soy Fernando Coladas ([@fcoladas](https://twitter.com/fcoladas)) e intentaré ir colgando en esta Wiki Actividades para realizar con la [IceZUM Alhambra](https://github.com/FPGAwars/icezum/) a un nivel que cualquier persona, por muy inexperta que sea, pueda llevarlo a buen fin.
+Hola a tod@s, soy Fernando Coladas ([@fcoladas](https://twitter.com/fcoladas)), intentaré ir colgando en esta Wiki Actividades para realizar con la [IceZUM Alhambra](https://github.com/FPGAwars/icezum/) a un nivel que cualquier persona, por muy inexperta que sea, pueda llevarlo a buen fin.
 Comentar que quiera iniciarse en este mundo, tiene un maravilloso [tutorial](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki) desde 0 de la mano de Juan Gonzalez-Gomez ([@Obijuan_cube](https://twitter.com/Obijuan_cube))
 
 
