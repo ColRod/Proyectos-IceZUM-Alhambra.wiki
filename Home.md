@@ -1,1 +1,1 @@
-Welcome to the Proyectos-IceZUM-Alhambra wiki!
+Hola a tod@s, soy Fernando Coladas e intentaré ir colgando en esta Wiki Actividades para realizar con la [IceZUM Alhambra](https://github.com/FPGAwars/icezum/).
