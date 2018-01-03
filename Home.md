@@ -4,7 +4,8 @@ Comentar que quiera iniciarse en este mundo, tiene un maravilloso [tutorial](htt
 
 ![https://github.com/ColRod/Proyectos-IceZUM-Alhambra/blob/master/Imagenes/icezum-alhambra-v1.1.jpg](https://github.com/ColRod/Proyectos-IceZUM-Alhambra/blob/master/Imagenes/icezum-alhambra-v1.1.jpg)
 
-1. Cómo crear una Memoria ROM
+
+1.- Cómo crear una Memoria ROM
 2.- Cómo crear una colección
 3.- Cómo hacer las luces de coche fantástico.
 
